@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="yi.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Bootstrap Layout</title>
+    <style>
+       
+        /* Custom media queries ordered from largest to smallest for max-width */
+        @media (max-width: 1400px) {
+            body { background-color: rgb(138, 108, 108); }
+            .r{
+                color: rgb(6, 119, 85);
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(2, 27, 27);
+                border-color: chocolate;
+            }
+             .containerx {
+                color: blueviolet;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(119, 134, 134);
+                border-color: chocolate;
+                
+            }
+        }
+        @media (max-width: 1200px) {
+            body { background-color: rgb(163, 26, 26); }
+            .c {
+                color: rgb(214, 226, 43);
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: large;
+                text-align: right;
+                background-color: burlywood; 
+                border-color: rgb(71, 243, 255);
+            }
+             .containerx {
+                color: blueviolet;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(173, 209, 12);
+                border-color: chocolate;
+            }
+        }
+        @media (max-width: 992px) {
+            body { background-color: rgb(112, 113, 129); }
+            .c {
+                color: rgb(144, 243, 14);
+                font-family: 'Times New Roman', Times, serif;
+                font-size: small;
+                text-align: right;
+                background-color: grey; 
+                border-color: rgb(140, 35, 238);
+            } 
+            .containerx {
+                color: blueviolet;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(26, 209, 209);
+                border-color: chocolate;
+            }
+
+        }
+        @media (max-width: 768px) {
+            body { background-color: rgb(112, 138, 108); }
+            .c {
+                color: rgb(22, 58, 40);
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size: smaller;
+                text-align: center;
+                background-color: yellowgreen; 
+                border-color: rgb(222, 247, 5);
+            } 
+        .containerx{
+                color: blueviolet;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(12, 185, 56);
+                border-color: chocolate;
+            }
+
+        }
+        
+            
+        @media (max-width: 576px) {
+            body { background-color: rgb(138, 113, 108); }
+            .c {
+                color: rgba(16, 30, 109, 0.541);
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-size: x-small;
+                text-align: center;
+                background-color: aqua;
+                border-color: rgb(12, 247, 215);
+            } .containerx {
+                color: blueviolet;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: x-large;
+                text-align: center;
+                background-color: rgb(32, 131, 131);
+            }
+
+        }
+
+        header{
+            position: fixed;
+            top: 0%;
+            left: 0%;
+            z-index: 100%;
+        }
+        .nav{
+            background-color:rgb(2, 126, 2);
+            opacity: 95%;
+            width: 100%;
+        }
+        .h2{
+        text-align: center;
+
+        }    
+        
+       
+       </style>
+         </head>
+    <body>
+
+    <h2>GROUP MEMBERS</h2>
+    <ol type="A">
+        <li>Iman</li>
+        <li>Yasmin</li>
+        <li>Eneb</li>
+    </ol>
+
+     <header >
+        <nav class="nav">   
+            <h2 class="ms-5">Grade 9 student portal</h2>
+            <div class="container">
+      <div class="d-flex justify-content-evenly rounded">
+        <div class="p-2 m-3 bg-info text-white rounded">Home</div>
+        <div class="p-2 m-3 bg-info text-white rounded">Sin</div>
+         <div class="p-2 m-3 bg-info text-white rounded">Register</div>
+         <div class="p-2 m-3 bg-info text-white rounded">Portal</div>
+        <div class="p-2 m-3 bg-info text-white rounded">Jornal</div>
+        <div class="p-2 m-3 bg-info text-white rounded">Library</div>
+        <div class="p-2 m-3 bg-info text-white rounded">Contact us</div>     
+      </div>
+    </div>
+        </nav>
+    </header>
+
+        <div class="c">
+            <div class="row bg-success text-white">
+                <div class="col border border-dark  p-3">English</div>
+                <div class="col border border-dark  p-3">Math</div>
+                <div class="col border border-dark  p-3">Chemistry</div>
+                <div class="col border border-dark  p-3">Biology</div>
+                <div class="col border border-dark  p-3">Physics</div>
+                <div class="col border border-dark  p-3">History</div>
+                <div class="col border border-dark  p-3">Geography</div>
+                <div class="col border border-dark  p-3">Economics</div>
+                <div class="col border border-dark  p-3">SAT</div>
+                <div class="col border border-dark  p-3">Civics</div>
+                <div class="col border border-dark  p-3">ICT</div>
+                <div class="col border border-dark  p-3">Arts</div>
+            </div>
+    </div>
+<br>
+    <!--One Row, 6 Column Page nov-4 --> 
+<div class="containerx"> 
+    <div class="row"> 
+<div class="col-sm-2 border border-white p-3">Eng</div> 
+<div class="col-sm-2 border border-white p-3">Math</div> 
+<div class="col-sm-2 border border-white p-3">Chem</div> 
+<div class="col-sm-2 border border-white p-3">Bio</div> 
+<div class="col-sm-2 border border-white p-3">Phy</div> 
+<div class="col-sm-2 border border-white p-3">Histo</div> 
+ </div>
+</div> 
+<br>
+<!-- One Row, 6 Column Page --> 
+<div class="containers"> 
+<div class="row bg-success text-white"> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">English</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Math</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Chemistry</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Biology</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">Physics</div> 
+<div class="col-6 col-sm-4 col-md-2 border border-dark p-3">History</div> 
+</div></div> 
+<!--nov-5-26-->
+<div class="containery mt-5"> 
+<div class="row"> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">  
+<div class="bg-primary text-white p-3">Column 1</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-secondary text-white p-3">Column 2</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-success text-white p-3">Column 3</div> </div> 
+<div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2"> 
+<div class="bg-danger text-white p-3">Column 4</div> </div> 
+</div> 
+</div>
+<!--nov-9-26-->
+<br>
+<div class="container bg-info bg-opacity-50 text-white p-2 mb-1">This container</div>
+<div class="container-fluid bg-danger bg-opacity-75 text-dark p-2 mb-1">This container fluid</div>
+<div class="container"> 
+    <div class="row"> 
+        <div class=" col-sm-6 col-md-4 col-lg-3 col-xl-2" > </div>
+        <div class="col bg-info p-3 m-3"> name</div>
+        <div class=" col-sm-6 col-md-4 col-lg-3 col-xl-2" > </div>
+        <div class="col bg-primary p-3 m-3">aht</div>
+        <div class=" col-sm-6 col-md-4 col-lg-3 col-xl-2" > </div>
+        <div class="col bg-danger p-3 m-3">cca</div>
+        <div class=" col-sm-6 col-md-4 col-lg-3 col-xl-2" > </div>
+        <div class="col bg-secondary p-3 m-3">total</div>
+    </div>
+    </div>
+    <!--nov-11-26-->
+    <div class="row justify-content-start bg-success m-2 p-2"> GOOD </div> 
+<div class="row justify-content-center bg-warning m-2 p-2"> MORNING</div> 
+<div class="row justify-content-end bg-danger m-2 p-2"> CLASS </div> 
+<div class="row align-items-start m-3">Those </div> 
+<div class="row align-items-center m-3"> Are </div> 
+<div class="row align-items-end m-3">our best </div> 
+<div class="container"> 
+        <!-- 1. Space-Between --> 
+        <h5 class="mt-3">1. justify-content-between</h5> 
+        <p>Items are placed at the start and end, with equal space between remaining items.</p> 
+        <div class="d-flex justify-content-between p-3 mb-4 rounded"> 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+        <!-- 2. Space-Around --> 
+        <h5>2. justify-content-around</h5> 
+        <p> Items have equal space on both sides (outer spaces are half the size of inner spaces).</p> 
+        <div class="d-flex justify-content-around p-3 mb-4 rounded" > 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+        <!-- 3. Space-Evenly --> 
+        <h5>3. justify-content-evenly</h5> 
+        <p>All items and outer edges have identical, perfectly equal spacing.</p>
+
+        <div class="d-flex justify-content-evenly p-3 mb-4 rounded" > 
+            <div class="p-2 bg-dark text-white rounded">Item 1</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 2</div> 
+            <div class="p-2 bg-dark text-white rounded">Item 3</div> 
+        </div> 
+    </div> 
+    <div class="container"> 
+        <h5 class="mb-3">Individual Item Alignment (`align-self-*`)</h5> 
+                <!-- Flex Container with a fixed height to show vertical alignment --> 
+        <div class="p-3 rounded text-white" > 
+                      <!-- Aligned to the top --> 
+            <div class="p-3 bg-dark rounded align-self-start "> align-self-start </div> 
+            <!-- Aligned to the middle --> 
+            <div class="p-3 bg-dark rounded align-self-center "> align-self-center </div> 
+            <!-- Aligned to the bottom --> 
+            <div class="p-3 bg-dark rounded align-self-end ">  align-self-end </div> 
+            <!-- Stretched to fill the container height (default behavior) --> 
+            <div class="p-3 bg-dark rounded align-self-stretch"> align-self-stretch </div>
+            </div>
+            </div>
+            <div class="container"> 
+<div class="row"> 
+<div class="col-9 border border-dark p-3">.col-9</div> 
+<div class="col-4 border border-dark p-3">.col-4<br>Since 9 + 4 = 13 &gt; 12, this 4- column-wide div gets 
+wrapped onto a new line as one contiguous unit.</div> 
+<div class="col-6 border border-dark p-3">.col-6<br>Subsequent columns continue along the new line.</div> 
+</div> 
+</div>
+<br>
+<!-- Column breaks with col-sm-3--> 
+<div class="container"> 
+<div class="row"> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<!-- Force next columns to break to new line --> 
+<div class="w-100"></div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+<div class="col-6 col-sm-3 border border-dark p-3">.col-6 .col-sm-3</div> 
+</div> 
+</div> 
+ <br>
+<!-- Column breaks with col-sm-4--> 
+<div class="container"> 
+<div class="row"> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<!-- Force next columns to break to new line at md breakpoint and up --> 
+<div class="w-100 d-none d-md-block"></div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+<div class="col-6 col-sm-4 border border-dark p-3">.col-6 .col-sm-4</div> 
+</div> 
+</div>
+<br>
+ 
+            <div class="container">
+            <div class="col-9 border border-white p-3">llll</div>
+             <div class="col-6 border border-white p-3">dddd</div>
+              <div class="col-4 border border-white p-3">bbbb</div>
+              </div>
+              <br>
+<!--nov-17-26-->
+
+<div class="container">
+            <div class="row bg-danger text-white">
+                <div class="col border border-dark  p-3 bg-danger">English</div>
+                <div class="col border border-dark  p-3 bg-dark">Math</div>
+                <div class="col border border-dark  p-3 bg-info">Chemistry</div>
+                <div class="col border border-dark  p-3 bg-primary">Biology</div>
+                <div class="col border border-dark  p-3 bg-secondary">Physics</div>
+                <div class="col border border-dark  p-3 bg-success">History</div>
+                <div class="col border border-dark  p-3 bg-warning">Geography</div>
+                <div class="col border border-dark  p-3 bg-danger">Economics</div>
+                <div class="col border border-dark  p-3 bg-info">SAT</div>
+                <div class="col border border-dark  p-3 bg-success">Civics</div>
+                <div class="col border border-dark  p-3 bg-primary">ICT</div>
+                <div class="col border border-dark  p-3 bg-secondary">Arts</div>
+            </div>
+</div>
+<br>
+<!-- Offset classes 1--> 
+<div class="container  text-white"> 
+<div class="row"> 
+<div class="col-md-4 border border-white bg-info">.col-md-4</div> 
+<div class="col-md-4 offset-md-4 border border-white bg-warning">.col-md-4 .offset-md-4</div> 
+</div> 
+<div class="row"> 
+<div class="col-md-3 offset-md-3 border border-white bg-dark">.col-md-3 .offset-md-3</div> 
+<div class="col-md-3 offset-md-3 border border-white bg-primary">.col-md-3 .offset-md-3</div> 
+</div> 
+<div class="row"> 
+<div class="col-md-6 offset-md-3 border border-white bg-success">.col-md-6 .offset-md-3</div> 
+</div> 
+</div>
+<br> 
+<div class="container  text-white"> 
+<div class="row"> 
+<div class="col-md-4 border border-white bg-danger">.col-md-4</div> 
+<div class="col-md-4 me-auto border border-white bg-info"> Margin on the right </div> 
+</div> 
+<div class="row"> 
+<div class="col-md-3 ms-md-auto border border-white bg-primary" >.col-md-3 .ms-md-auto</div> 
+<div class="col-md-3 ms-md-auto border border-white bg-secondary">.col-md-3 .ms-md-auto</div>  
+</div>
+<div class="row"> 
+<div class="col-auto me-auto border border-white bg-warning">.col-auto .me-auto</div> 
+<div class="col-auto border border-white bg-success">.col-auto</div> 
+<div class="mb-1 border border-white bg-dark">Box with margin on all sides</div> 
+<div class="my-3 border border-white bg-secondary">Top and bottom margin</div> 
+<div class="ms-3border border-white bg-warning">Margin on the left</div> 
+<div class="mx-auto border border-white bg-info" style="width: 200px;">  Centered box </div> 
+<div class="mt-2 mt-md-5 border border-white bg-danger"> 
+  
+</div> 
+</div></div> 
+<br>
+
+<!--nov-19-26-->
+
+<div class="col-3 bg-light p-3 border"> 
+.col-3: width of 25% 
+</div> 
+<div class="col-sm-9 bg-light p-3 border"> 
+.col-sm-9: width of 75% above sm breakpoint 
+</div>
+ <br>
+<!--add on this code all “gx-3, gy3, and g-3”--> 
+<div class="container overflow-hidden"> 
+<div class="row g-5"> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+<div class="col-6"> 
+<div class="p-3 border bg-light">Custom column padding</div> 
+</div> 
+</div> </div>
+<br>
+div class="container text-center"> 
+<div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3"> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col">  
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>     </div> 
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>      
+<div class="col"> 
+<div class="p-3 border border-4 border-primary">Row column</div>    </div>  
+</div> 
+</div> 
+<!--nov-23-2026-->
+<ul class="list-inline"> 
+<li class="list-inline-item">Item 1</li> 
+<li class="list-inline-item">Item 2</li> 
+<li class="list-inline-item">Item 3</li> 
+</ul>
+
+<h1 class="text-lowercase text-primary">Eneb</h1>
+<h2 class="text-uppercase text-muted">Iman</h2>
+<h3 class="text-capitalize text-success">Yasmin</h3>
+<h4  class="text-lowercase text-danger">Elias</h4>
+<h5 class="text-each text-info">Yimer</h5>
+<h6 class="text-uppercase text-warning">Mohammed</h6>
+<P class="text-success"><i><b><u><del><mark>This is paragraph</mark></del></u></b></i></P>
+
+<!--Dec-3-2026-->
+<div class="container mt-3">
+    <p> rounded image</p>
+<img src="https://tse2.mm.bing.net/th/id/OIP.uC_sO9SYT8b8_0MvDkLkDAHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="rounded .float-end" alt="hhh" width="300" height="250">
+ <p> rounded-circle image</p>
+<img src="https://tse4.mm.bing.net/th/id/OIP.Y6xcAVpSRal1u2wiJujFmwHaFx?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="rounded-circle" alt="hhh" width="400" height="350">
+ <p> thumbnail image</p>
+<img src="https://tse3.mm.bing.net/th/id/OIP.A4WlcnQYbGOP15PxQ1bMBQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-thumbnail float-endimg-fluid" alt="hhh" width="400" height="350">
+</div><br>
+<!--Dec-7-2026-->
+<div> 
+<figure class="figure"> 
+<img src="https://th.bing.com/th/id/OIP.y4i2yexQ2YynbcOrBvCW3wHaE7?w=252&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="figure-img img-fluid rounded"alt="Gonder Fasil Gibi"> 
+<figcaption class="figure-caption"> Caption(Fig.1): Gonder Fasil Gibi. 
+</figcaption></figure> </div> 
+
+<div class="container mt-5"> 
+<h2>Button Examples</h2> 
+<button class="btn btn-primary">Primary Button</button> 
+<button class="btn btn-secondary">Secondary Button</button> 
+<button class="btn btn-success">Success Button</button> 
+<button class="btn btn-danger">Danger Button</button> 
+<button class="btn btn-warning">Warning Button</button> 
+<button class="btn btn-info">Info Button</button> 
+<button class="btn btn-light">Light Button</button> 
+<button class="btn btn-dark">Dark Button</button></div><br>
+<!--Dec-14-2026-->
+
+<div class="btn-group" role="group" aria-label="Basic example"> 
+<button type="button" class="btn btn-success">Web Design and Development</button> 
+<button type="button" class="btn btn-outline-warning">PC Maintenance and Networking</button> 
+<button type="button" class="btn btn-outline-danger">Construction Finishing Works</button>
+</div>
+
+
+<div class="container mt-5"> 
+<div class="accordion" id="accordionExample"> 
+<div class="accordion-item"> 
+<h2 class="accordion-header" id="headingOne"> 
+<button class="accordion-button" type="button" data-bs- toggle="collapse" data-bs-target="#collapseOne" 
+aria- expanded="true" aria-controls="collapseOne"> Accordion Item #1 </button> 
+</h2> 
+<div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+ data-bs- parent="#accordionExample"> 
+<div class="accordion-body"> This is the first item's accordion body. </div> 
+</div> </div> </div>  </div><br>
+
+<div class="alert alert-success" role="alert"> This is a success alert—check it out! </div> 
+<div class="container mt-5"> 
+<div class="alert alert-success" role="alert"> This is a success alert—heck it out! </div> 
+<div class="alert alert-danger" role="alert"> This is a danger alert—something went wrong! </div> 
+<div class="alert alert-warning" role="alert"> This is a warning alert—please pay attention! </div>
+</div>
+
+<h1>Example Heading <span class="badge bg- primary">New</span></h1> 
+<h2>Example Subheading <span class="badge bg- success">Live</span></h2>
+
+<button type="button" class="btn btn-primary"> Notifications <span class="badge bg-light text-dark"> 4</span> 
+</button> <br>
+
+<span class="badge bg-primary">Primary</span> 
+<span class="badge bg-secondary">Secondary</span> 
+<span class="badge bg-success">Success</span> 
+<span class="badge bg-danger">Danger</span> 
+<span class="badge bg-warning text-dark">Warning</span> 
+<span class="badge bg-info text-dark">Info</span> 
+<span class="badge bg-light text-dark">Light</span> 
+<span class="badge bg-dark">Dark</span><br>
+
+
+<!--Dec-21-2026-->
+
+<div class="container mt-5"> 
+<div class="card" style="width: 18rem;"> 
+<img src="https://via.placeholder.com/150" class="card-img-top" alt="..."> 
+<div class="card-body"> 
+<h5 class="card-title">CTE Grade 12 Modules</h5> 
+<p class="card-text">Ministry of Education: CTE Program is preparing 12 Modules for Grade 12 students.</p> 
+<a href="#" class="btn btn-primary">Click here to explore</a> 
+</div> </div> </div> ><br>
+
+<div id="carouselExample" class="carousel slide" data-bs- ride="carousel"> 
+<div class="carousel-inner"> 
+<div class="carousel-item active"> 
+<img src="https://th.bing.com/th?id=OIF.49U1KMFlVfxgSg%2fZjzHgdw&w=205&h=210&c=7&r=0&o=7&pid=1.7&rm=3" height = "100" width ="35" class="d-block w-100" alt="..."> 
+</div> 
+<div class="carousel-item"> 
+<img src="https://tse3.mm.bing.net/th/id/OIP.9TOkNlW2db2wHa-uKJojUQHaFG?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" height = "200" width = "20" class="d-block w-100" alt="..."> 
+</div> 
+<div class="carousel-item"> 
+<img src="https://th.bing.com/th/id/OIP.e62uIti__6ai-bXs6quo-wHaE9?w=245&h=180&c=7&r=0&o=7&pid=1.7&rm=3" height = "200" width = "20" class="d-block w-100" alt="..."> 
+</div></div> 
+<button class="carousel-control-prev" type="button" data-bs- target="#carouselExample" data-bs-slide="prev"> 
+<span class="carousel-control-prev-icon" aria-hidden="true"></span> 
+<span class="visually-hidden">Previous</span> 
+</button> 
+<button class="carousel-control-next" type="button" data-bs- target="#carouselExample" data-bs-slide="next"> 
+<span class="carousel-control-next-icon" aria-hidden="true"></span> 
+<span class="visually-hidden">Next</span> 
+</button> 
+</div><br>
+
+<!--dec-23-26-->
+ <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Ministry of Education: CTE Program</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- Mismatched ID: button points to #navbarNav, not #navbarNavWrong -->
+    <div class="collapse navbar-collapse" id="navbarNavWrong">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--dec-24-2026-->
+<br><nav class="navbar navbar-expand-sm bg-light"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link" href="#">Link 1</a></li>
+<li class="nav-item"> <a class="nav-link" href="#">Link 2</a></li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link 3</a></li> 
+</ul> 
+</div> </nav> 
+<div class="container-fluid mt-3"> 
+<h3>Basic Navbar Example</h3> 
+<p>A navigation bar is a navigation header that is placed at the top of the page.</p> 
+<p>The navbar-expand-xxl|xl|lg|md|sm class determines when the navbar should stack vertically (on 
+xxlarge, extra large, large, medium or small screens).</p> </div> 
+
+<nav class="navbar bg-light"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link" href="#">Link 1</a></li> 
+<li class="nav-item"><a class="nav-link" href="#">Link 2</a></li> 
+<li class="nav-item"><a class="nav-link" href="#">Link 3</a></li> 
+</ul> 
+</div> </nav> 
+<div class="container-fluid mt-3"> 
+<h3>Vertical Navbar Example</h3> 
+<p>A navigation bar is a navigation header that is placed at the top of the page.</p> 
+</div> 
+
+<nav class="navbar navbar-expand-sm bg-light justify-content- center"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link" href="#">Link 1</a> </li> 
+<li class="nav-item"><a class="nav-link" href="#">Link 2</a> </li> 
+<li class="nav-item"><a class="nav-link" href="#">Link 3</a> </li> </ul> </nav> 
+<div class="container-fluid mt-3"> 
+<h3>Centered Navbar</h3> 
+<p>Use the .justify-content-center class to center the navigation 
+bar.</p> 
+<p>In this example, the navbar will be centered on medium, large and extra large screens. On small screens it 
+will be displayed vertically and left-aligned (because of the .navbar-expand-sm class).</p> 
+</div>
+
+<!--dec-28-26-->
+<div class="container mt-3"> 
+<h3>Colored Navbar</h3> 
+</div> 
+<nav class="navbar navbar-expand-sm bg-light navbar-light"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li>  
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-primary navbar-dark">
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-success navbar-dark"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a></li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a></li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a></li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-info navbar-dark"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-warning navbar-dark"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a></li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-danger navbar-dark">
+    <div class="container-fluid"> 
+<ul class="navbar-nav"> <li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div> 
+</nav> 
+<nav class="navbar navbar-expand-sm bg-info navbar-dark"> 
+<div class="container-fluid"> 
+<ul class="navbar-nav"> 
+<li class="nav-item"> <a class="nav-link active" href="#">Home</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="#">Assesment</a></li> 
+<li class="nav-item"> <a class="nav-link" href="#">Link</a></li> 
+<li class="nav-item"> <a class="nav-link disabled" href="#">Online Exam</a> </li> 
+</ul> 
+</div>
+</nav>
+<br>
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark"> 
+<div class="container-fluid"> 
+<a class="navbar-brand" href="javascript:void(0)">Logo</a> 
+<button class="navbar-toggler" type="button" data-bs- toggle="collapse" data-bs-target="#mynavbar"> 
+<span class="navbar-toggler-icon"></span> 
+</button> 
+<div class="collapse navbar-collapse" id="mynavbar"> 
+<ul class="navbar-nav me-auto"> 
+<li class="nav-item"> <a class="nav-link" href="javascript:void(0)">Link</a> </li> 
+<li class="nav-item"> <a class="nav-link" href="javascript:void(0)">Link</a> </li> 
+<li class="nav-item">  <a class="nav-link" href="javascript:void(0)">Link</a> </li> 
+</ul> 
+<form class="d-flex"> 
+<input class="form-control me-2" type="text" placeholder="Search"> 
+<button class="btn btn-primary" type="button">Search</button> 
+</form>   </div> </nav> 
+<div class="container-fluid mt-3"> 
+  </div> </navbar> 
+
+<!--dec-29-26-->
+
+
+<script src="" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
